@@ -1,5 +1,5 @@
 Welcome to the cunyresumebuilder wiki!
-<h1>cunyresumebuilder
+<h3>cunyresumebuilder</h3>
 Installation instructions.
 <pre>
 For this class project I recommend doing it as follows
