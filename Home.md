@@ -1,6 +1,7 @@
 Welcome to the cunyresumebuilder wiki!
-# cunyresumebuilder
+<h1>cunyresumebuilder
 Installation instructions.
+<pre>
 For this class project I recommend doing it as follows
 1) download and install git https://git-for-windows.github.io/
 2) mkdir c:\android-development
@@ -10,3 +11,4 @@ For this class project I recommend doing it as follows
 6) New Project ----> Import Project ---> c:\android-development\cunyresumebuilder
 7) The project should now show up in android-studio
 8) Under run you should see [app] - click on it - the application will now launch.
+</pre>
